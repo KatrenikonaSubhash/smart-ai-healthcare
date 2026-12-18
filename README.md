@@ -153,7 +153,7 @@ smart-ai-healthcare/
 ## 📸 Screenshots
 
 ### Account-creation 
-![Account-creation Logs](screenshots/Account-creation.png)
+![account-creation Logs](screenshots/Account-creation.png)
 
 ### Login & Theme Showcase
 ![Login Page](screenshots/login.png)
