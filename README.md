@@ -152,7 +152,32 @@ smart-ai-healthcare/
 
 ## 📸 Screenshots
 
-*(Upload your screenshots to a `screenshots/` folder in this repo, then remove the comment markers below to display them.)*
+### Login & Theme Showcase
+![Login Page](screenshots/login.png)
+
+### Vitals Monitoring & Explainable AI (SHAP)
+![Vitals and SHAP AI](screenshots/vitals-shap.png)
+
+### Faulty Sensor Noise Rejection
+![Faulty Sensor Rejection](screenshots/faulty-sensor.png)
+
+### Disease & Medicine Predictor
+![Disease and Medicine Predictor](screenshots/disease-predictor.png)
+
+### Medical Report Analyzer (26 Biomarkers)
+![Medical Report Analyzer](screenshots/report-analyzer.png)
+
+### Pincode Doctors & Nearby Hospitals Map
+![Nearby Hospitals Map](screenshots/hospitals-map.png)
+
+### Pre-Booked Appointments & Live Video Call
+![Appointments and Video Call](screenshots/video-call.png)
+
+### History Logs
+![History Logs](screenshots/history-logs.png)
+
+### History Logs
+![History Logs](screenshots/Account-creation.png)
 
 <!--
 ![Login Page](screenshots/login.png)
