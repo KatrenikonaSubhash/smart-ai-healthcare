@@ -176,8 +176,8 @@ smart-ai-healthcare/
 ### History Logs
 ![History Logs](screenshots/history-logs.png)
 
-### History Logs
-![History Logs](screenshots/Account-creation.png)
+### Account-creation 
+![Account-creation Logs](screenshots/Account-creation.png)
 
 <!--
 ![Login Page](screenshots/login.png)
