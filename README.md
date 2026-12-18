@@ -10,7 +10,7 @@ An end-to-end, explainable **Smart AI Healthcare System** built with **FastAPI**
 |---|---|
 | **Frontend Portal (Streamlit)** | <https://smart-ai-healthcare.onrender.com> |
 | **Backend API (Health Check)** | https://smart-ai-healthcare-api-xsko.onrender.com |
-| **Backend API Docs (Swagger UI)** | https://smart-ai-healthcare-api.onrender.com/docs |
+| **Backend API Docs (Swagger UI)** | https://smart-ai-healthcare-api-xsko.onrender.com/docs |
 
 > *Note: Hosted on Render's Free tier — inactive services spin down after about 15 minutes and typically take 30–60 seconds to wake up on the first request. Local SQLite data (`healthcare.db`) is temporary on Free-tier restarts and redeploys.*
 
