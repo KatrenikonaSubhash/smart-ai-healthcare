@@ -103,53 +103,6 @@ smart-ai-healthcare/
 
 ---
 
-## 💻 Run Locally
-
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/smart-ai-healthcare.git
-   cd smart-ai-healthcare
-   ```
-
-2. **Create and activate a virtual environment:**
-   ```bash
-   python -m venv venv
-   # Windows PowerShell:
-   .\venv\Scripts\Activate.ps1
-   # macOS / Linux:
-   source venv/bin/activate
-   ```
-
-3. **Install dependencies:**
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-4. **Start the FastAPI backend (Terminal 1):**
-   ```bash
-   uvicorn backend.main:app --reload --port 8000
-   ```
-   Interactive API docs: `http://127.0.0.1:8000/docs`
-
-5. **Start the Streamlit frontend (Terminal 2):**
-   ```bash
-   streamlit run frontend/app.py
-   ```
-   Portal URL: `http://localhost:8501`
-
----
-
-## ⚙️ Render Deployment Configuration
-
-| Service | Start Command | Environment Variables |
-|---|---|---|
-| **Backend** (`smart-ai-healthcare-api`) | `uvicorn backend.main:app --host 0.0.0.0 --port $PORT` | `JWT_SECRET` (required), `GEOAPIFY_API_KEY` (optional) |
-| **Frontend** (`smart-ai-healthcare`) | `streamlit run frontend/app.py --server.port $PORT --server.address 0.0.0.0 --server.headless true` | `API_URL` = live backend URL (no trailing `/`) |
-
-*Build command for both services:* `pip install -r requirements.txt`
-
----
-
 ## 📸 Screenshots
 
 ### Account-creation 
